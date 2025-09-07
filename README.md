@@ -18,7 +18,7 @@ The YourVibes ecosystem is composed of multiple services working together:
 - **Web Client (React/Next.js)** → [yourvibes-client](https://github.com/Trunks-Pham/yourvibes-client)  
   The main web application for end-users.  
 
-- **Admin CMS (React/Next.js)** → [yourvibes-client-cms](https://github.com/Trunks-Pham/yourvibes-client-cms)  
+- **Admin CMS (React/Next.js)** → [yourvibes-cms](https://github.com/Trunks-Pham/yourvibes-cms)  
   A content management system for platform administrators.  
 
 - **AI Service (Python)** → [yourvibes_ai_service_python](https://github.com/Trunks-Pham/yourvibes_ai_service_python)  
@@ -86,8 +86,8 @@ The system uses **PostgreSQL** with a schema designed to support all core social
 
 We contributions! Follow these steps:  
 
-1. **Fork this repo** → [yourvibes-client](https://github.com/Trunks-Pham/yourvibes-client).  
+1. **Fork this repo** 
 2. **Clone your fork:**  
    ```bash
-   git clone https://github.com/<your-username>/yourvibes-client.git
-   cd yourvibes-client
+   git clone https://github.com/<your-username>/yourvibes-.git
+   cd yourvibes-
